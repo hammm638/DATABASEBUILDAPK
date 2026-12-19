@@ -1,0 +1,20 @@
+{
+  "updatedAt": "2026-12-19T07:37:49.693Z",
+  "totalUsers": 0,
+  "buildSuccess": 0,
+  "buildFailed": 0,
+  "buildTotal": 0,
+  "historyEntries": 0,
+  "historyByType": {},
+  "failedErrorsLogged": 0,
+  "blockedUsers": 0,
+  "resellers": 0,
+  "settings": {
+    "maintenance": false,
+    "antispam": {
+      "maxBuilds": 4,
+      "windowMs": 600000
+    },
+    "buildDelayMs": 180000
+  }
+}
