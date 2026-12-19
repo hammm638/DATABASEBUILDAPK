@@ -40,5 +40,16 @@
     "durationSec": 796,
     "fileName": "Auvalys-main.zip",
     "at": "2026-12-19T08:22:27.248Z"
+  },
+  {
+    "id": 1797679694363,
+    "userId": 7523570109,
+    "type": "web2apk",
+    "buildType": "release",
+    "status": "success",
+    "runId": 50481570945,
+    "durationSec": 138,
+    "fileName": null,
+    "at": "2026-12-19T11:28:14.363Z"
   }
 ]
