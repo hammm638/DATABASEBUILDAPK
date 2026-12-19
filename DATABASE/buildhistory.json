@@ -19,5 +19,15 @@
     "runId": 50461991005,
     "fileName": "Auvalys-main.zip",
     "at": "2026-12-19T07:52:03.263Z"
+  },
+  {
+    "id": 1797666996622,
+    "userId": 8249036559,
+    "type": "flutter",
+    "buildType": "release",
+    "status": "failed",
+    "runId": 50462378619,
+    "fileName": "Auvalys-main.zip",
+    "at": "2026-12-19T07:56:36.622Z"
   }
 ]
