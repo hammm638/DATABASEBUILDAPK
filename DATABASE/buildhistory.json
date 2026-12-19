@@ -9,5 +9,15 @@
     "durationSec": 510,
     "fileName": "RED BULL (1).zip",
     "at": "2026-12-19T07:49:57.571Z"
+  },
+  {
+    "id": 1797666723263,
+    "userId": 7523570109,
+    "type": "flutter",
+    "buildType": "release",
+    "status": "failed",
+    "runId": 50461991005,
+    "fileName": "Auvalys-main.zip",
+    "at": "2026-12-19T07:52:03.263Z"
   }
 ]
