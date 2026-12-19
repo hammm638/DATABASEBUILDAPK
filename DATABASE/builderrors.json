@@ -1,0 +1,19 @@
+[
+  {
+    "id": 1797666735386,
+    "kind": "compile",
+    "userId": 7523570109,
+    "username": "digitecid_official",
+    "fullName": "Xylicz @Xylicz_official",
+    "type": "Flutter",
+    "project": "Auvalys-main.zip",
+    "runId": 50461991005,
+    "step": "Run echo \"📥 Mendownload project dari release: build-7523570109-1797666671783\"",
+    "category": "? Error Tidak Dikenali",
+    "durationSec": 29,
+    "error": "2026-12-19T07:51:59.0129379Z   inflating: project_extracted/Auvalys-main/app/src/main/kotlin/com/auvalys/music/ui/player/ErrorView.kt\n2026-12-19T07:51:59.1196984Z   inflating: project_extracted/Auvalys-main/app/src/test/kotlin/com/auvalys/music/feature/temu/TemuErrorsTest.kt\n2026-12-19T07:51:59.1663493Z ##[error]Process completed with exit code 1.",
+    "ai": "Maaf, pengembang Flutter Anda tidak berhasil. Penyebab utama error adalah ketika Anda mencoba mengompilasi project Anda, ternyata ada file yang tidak dapat diinflasi (diunggah) ke dalam project. File-file tersebut adalah ErrorView.kt dan TemuErrorsTest.kt yang berlokasi di project_extracted/Auvalys-main/app/src/main/kotlin dan project_extracted/Auvalys-main/app/src/test/kotlin.\nUntuk memperbaiki error, Anda perlu memastikan bahwa file-file tersebut benar-benar ada di project Anda dan tidak ada yang hilang atau rusak. Pastikan juga bahwa file-file tersebut memiliki ekstensi .kt (file Kotlin) dan tidak ada yang memiliki ekstensi lain. Jika sudah yakin, Anda dapat mencoba mengompilasi project lagi.",
+    "aiError": null,
+    "at": "2026-12-19T07:52:15.386Z"
+  }
+]
