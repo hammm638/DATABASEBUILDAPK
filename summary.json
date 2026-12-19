@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-19T07:51:49.694Z",
+  "updatedAt": "2026-12-19T07:52:11.263Z",
   "totalUsers": 1,
   "buildSuccess": 1,
-  "buildFailed": 0,
-  "buildTotal": 1,
-  "historyEntries": 1,
+  "buildFailed": 1,
+  "buildTotal": 2,
+  "historyEntries": 2,
   "historyByType": {
     "flutter": {
       "success": 1,
-      "failed": 0
+      "failed": 1
     }
   },
   "failedErrorsLogged": 0,
