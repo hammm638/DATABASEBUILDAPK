@@ -51,5 +51,16 @@
     "durationSec": 138,
     "fileName": null,
     "at": "2026-12-19T11:28:14.363Z"
+  },
+  {
+    "id": 1797727247347,
+    "userId": 7523570109,
+    "type": "web2apk",
+    "buildType": "release",
+    "status": "success",
+    "runId": 50560462023,
+    "durationSec": 92,
+    "fileName": null,
+    "at": "2026-12-20T00:40:47.347Z"
   }
 ]
