@@ -94,5 +94,15 @@
     "runId": 50712862038,
     "fileName": "protect-app (3).zip",
     "at": "2026-12-21T02:15:18.626Z"
+  },
+  {
+    "id": 1797819657406,
+    "userId": 7523570109,
+    "type": "flutter",
+    "buildType": "release",
+    "status": "failed",
+    "runId": 50713251609,
+    "fileName": "protect-app.zip",
+    "at": "2026-12-21T02:20:57.406Z"
   }
 ]
