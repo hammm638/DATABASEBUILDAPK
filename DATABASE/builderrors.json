@@ -66,5 +66,22 @@
     "ai": "Halo, pengguna GAGAL!\nPenyebab utama errornya adalah karena tidak ada file Gradle yang sesuai dengan proyek Flutter yang kamu kerjakan. Gradle adalah tool untuk mengelola proyek Android, dan file-file yang dibutuhkan ada di direktori /home/runner/work/webzip/webzip.\nUntuk memperbaiki error ini, kamu harus memastikan bahwa kamu telah mengecheck out repositori yang tepat dan semua file Gradle ada di direktori tersebut. Coba cek kembali repositori dan pastikan semua file Gradle ada di tempatnya.",
     "aiError": null,
     "at": "2026-12-21T02:15:27.636Z"
+  },
+  {
+    "id": 1797819668188,
+    "kind": "compile",
+    "userId": 7523570109,
+    "username": "digitecid_official",
+    "fullName": "Xylicz @Xylicz_official",
+    "type": "Flutter",
+    "project": "protect-app.zip",
+    "runId": 50713251609,
+    "step": "Run case \"$APK_SIZE\" in",
+    "category": "⌬ Gradle/Android",
+    "durationSec": 196,
+    "error": "2026-12-21T02:18:04.8415299Z gradle cache is not found\n2026-12-21T02:18:39.2179051Z     ! Unable to access driver information using 'eglinfo'.\n2026-12-21T02:18:39.2180393Z     • Android Studio not found; download from https://developer.android.com/studio/index.html\n2026-12-21T02:18:43.3091924Z org.gradle.jvmargs=-Xmx8G -XX:MaxMetaspaceSize=4G -XX:ReservedCodeCacheSize=512m -XX:+HeapDumpOnOutOfMemoryError\n2026-12-21T02:18:43.5678191Z (node:3040) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\n2026-12-21T02:20:04.0172394Z \u001b[36;1mERROR_FOUND=0\u001b[0m\n2026-12-21T02:20:04.0173713Z \u001b[36;1m    ERROR_FOUND=1\u001b[0m\n2026-12-21T02:20:04.0175879Z \u001b[36;1m      ERROR_FOUND=1\u001b[0m\n2026-12-21T02:20:04.0178010Z \u001b[36;1mif [ $ERROR_FOUND -eq 1 ]; then\u001b[0m\n2026-12-21T02:20:04.0181786Z \u001b[36;1m    ERROR_FOUND=1\u001b[0m\n2026-12-21T02:20:04.0182404Z \u001b[36;1mif [ $ERROR_FOUND -eq 1 ]; then\u001b[0m\n2026-12-21T02:20:04.0995458Z \u001b[36;1m# Hapus self-import \"import <package_sendiri>.R;\" yang sering bikin error\u001b[0m\n2026-12-21T02:20:04.0996554Z \u001b[36;1m        text = path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-21T02:20:04.0996906Z \u001b[36;1m    except Exception:\u001b[0m\n2026-12-21T02:20:04.1002356Z \u001b[36;1m    manifest_text = manifest_path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-21T02:20:04.1004165Z \u001b[36;1m    text = gradle_path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-21T02:20:04.1317559Z \u001b[36;1mcat \"$BUILD_GRADLE\" 2>/dev/null || echo \"(not found)\"\u001b[0m\n2026-12-21T02:20:04.1433310Z (not found)\n2026-12-21T02:20:51.7845877Z FAILURE: Build failed with an exception.\n2026-12-21T02:20:51.7854633Z Execution failed for task ':gradle:compileKotlin' (registered by plugin class 'org.jetbrains.kotlin.gradle.plugin.KotlinPluginWrapper').\n2026-12-21T02:20:51.7855519Z    > Compilation error. See log for more details\n2026-12-21T02:20:51.7856867Z BUILD FAILED in 45s\n2026-12-21T02:20:52.1833189Z Gradle task assembleRelease failed with exit code 1\n2026-12-21T02:20:52.1897602Z ##[error]Process completed with exit code 1.",
+    "ai": "Halo!\nPengguna GAGAL, kamu tidak perlu khawatir! Saya, asisten developer di bot builder APK, akan membantu kamu menyelesaikan masalah ini.\nPenyebab utama error adalah:\n* Gradle cache tidak ditemukan, sehingga membuat proses kompilasi gagal.\n* Android Studio tidak terinstal, sehingga tidak bisa diakses.\n* Terdapat masalah dengan heap memory yang terlalu besar.\nLangkah perbaikan konkret:\n1. Pastikan Gradle cache sudah terinstal dengan perintah `flutter pub cache repair` di terminal.\n2. Unduh dan instal Android Studio dari https://developer.android.com/studio/index.html.\n3. Pastikan heap memory sudah sesuai dengan spesifikasi dengan mengatur `org.gradle.jvmargs` di file `gradle.properties`.\nDengan melakukan langkah-langkah di atas, kamu bisa mengatasi error dan membuat APK GAGAL bisa berjalan dengan lancar!",
+    "aiError": null,
+    "at": "2026-12-21T02:21:08.188Z"
   }
 ]
