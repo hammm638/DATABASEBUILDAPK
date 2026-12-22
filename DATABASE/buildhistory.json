@@ -236,5 +236,15 @@
     "durationSec": 494,
     "fileName": "APP-update (1).zip",
     "at": "2026-12-22T05:15:51.561Z"
+  },
+  {
+    "id": 1797948917480,
+    "userId": 7523570109,
+    "type": "flutter",
+    "buildType": "release",
+    "status": "failed",
+    "runId": 51079308329,
+    "fileName": "base apk rdvsp v4.zip",
+    "at": "2026-12-22T14:15:17.480Z"
   }
 ]
