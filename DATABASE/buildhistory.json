@@ -341,5 +341,15 @@
     "durationSec": 509,
     "fileName": "RedBullV2.zip",
     "at": "2026-12-23T09:17:22.358Z"
+  },
+  {
+    "id": 1798018104322,
+    "userId": 7523570109,
+    "type": "kotlin",
+    "buildType": "release",
+    "status": "failed",
+    "runId": 51297929515,
+    "fileName": "Auvalys-main.zip",
+    "at": "2026-12-23T09:28:24.322Z"
   }
 ]
