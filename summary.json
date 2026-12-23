@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23T09:55:22.372Z",
+  "updatedAt": "2026-12-23T09:57:54.823Z",
   "totalUsers": 3,
   "buildSuccess": 25,
-  "buildFailed": 12,
-  "buildTotal": 37,
-  "historyEntries": 37,
+  "buildFailed": 13,
+  "buildTotal": 38,
+  "historyEntries": 38,
   "historyByType": {
     "flutter": {
       "success": 17,
@@ -12,7 +12,7 @@
     },
     "kotlin": {
       "success": 1,
-      "failed": 4
+      "failed": 5
     },
     "web2apk": {
       "success": 7,
