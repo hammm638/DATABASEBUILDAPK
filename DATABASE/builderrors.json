@@ -253,5 +253,22 @@
     "ai": "Halo pengguna GAGAL!\nPernyataan gagal kamu menunjukkan bahwa ada beberapa kesalahan dalam proses kompilasi APK. Berikut adalah penyebab utama dan langkah perbaikan:\n1. Penyebab utama: Masalahnya ada di beberapa perintah `echo` yang tidak sesuai dengan kondisi.\n2. Langkah perbaikan:\n   - Periksa apakah variabel `$TAG`, `$COUNT`, dan `$BG` sudah terdefinisi dengan benar. Jika belum, definisikan variabel-variabel tersebut dengan nilai yang benar.\n   - Pastikan proses download ZIP sudah berjalan dengan benar dan tidak ada kesalahan saat mendownload file ZIP.\n   - Periksa file ZIP yang diunduh, apakah sudah benar-benar berisi 1 file dan tidak ada password yang diperlukan untuk membukanya.\n   - Jika semua sudah benar, coba jalankan proses kompilasi lagi untuk melihat apakah error masih muncul.",
     "aiError": null,
     "at": "2026-12-23T09:57:56.896Z"
+  },
+  {
+    "id": 1798051619522,
+    "kind": "compile",
+    "userId": 6302463001,
+    "username": "Leonnzy",
+    "fullName": "𝐋𝐞𝐨𝐧𝐧𝐙𝐲? #4Tos",
+    "type": "Kotlin (Gradle)",
+    "project": "Auvalys-main.zip",
+    "runId": 51410176664,
+    "step": "Run set -eo pipefail",
+    "category": "⌬ Gradle/Android",
+    "durationSec": 143,
+    "error": "2026-12-23T18:44:50.1374473Z \u001b[36;1m[ \"$OK\" = 1 ] || { echo \"::error::Gagal download ZIP dari release $TAG.\"; exit 1; }\u001b[0m\n2026-12-23T18:44:54.6976422Z \u001b[36;1m[ \"$COUNT\" -eq 1 ] || { echo \"::error::Release harus berisi tepat 1 ZIP (ada $COUNT).\"; exit 1; }\u001b[0m\n2026-12-23T18:44:54.6976832Z \u001b[36;1munzip -tq ./*.zip || { echo \"::error::ZIP rusak atau berpassword.\"; exit 1; }\u001b[0m\n2026-12-23T18:44:54.9373155Z No errors detected in compressed data of ./Auvalys-main.zip.\n2026-12-23T18:44:55.1720208Z \u001b[36;1m  [ -z \"$BG\" ] && { echo \"::error::settings.gradle / build.gradle tidak ditemukan di ZIP. Ini bukan project Android Gradle.\"; exit 1; }\u001b[0m\n2026-12-23T18:44:55.1917351Z \u001b[36;1mfail() { echo \"::error::$1\"; ERR=1; }\u001b[0m\n2026-12-23T18:44:55.2067882Z find: write error\n2026-12-23T18:45:58.8627062Z > Task :engine:checkKotlinGradlePluginConfigurationErrors SKIPPED\n2026-12-23T18:46:41.3622658Z FAILURE: Build failed with an exception.\n2026-12-23T18:46:41.3717466Z Execution failed for task ':app:processReleaseResources' (registered by plugin 'com.android.internal.application').\n2026-12-23T18:46:41.3748799Z    > Android resource linking failed\n2026-12-23T18:46:41.3750013Z      ERROR: /home/runner/work/webzip/webzip/src/project/Auvalys-main/app/src/main/AndroidManifest.xml:57:5-740:19: AAPT: error: attribute 'android:name' in <application> tag must be a valid Java class name.\n2026-12-23T18:46:41.3793709Z * Exception is:\n2026-12-23T18:46:41.3794578Z org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':app:processReleaseResources' (registered by plugin 'com.android.internal.application').\n2026-12-23T18:46:41.3816572Z \tat org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)\n2026-12-23T18:46:41.3844963Z Caused by: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionException: A failure occurred while executing com.android.build.gradle.internal.res.LinkApplicationAndroidResourcesTask$TaskAction\n2026-12-23T18:46:41.3983345Z Caused by: com.android.builder.internal.aapt.v2.Aapt2Exception: Android resource linking failed\n2026-12-23T18:46:41.3984603Z ERROR: /home/runner/work/webzip/webzip/src/project/Auvalys-main/app/src/main/AndroidManifest.xml:57:5-740:19: AAPT: error: attribute 'android:name' in <application> tag must be a valid Java class name.\n2026-12-23T18:46:41.3986392Z \tat com.android.builder.internal.aapt.v2.Aapt2Exception$Companion.create(Aapt2Exception.kt:44)\n2026-12-23T18:46:41.3987",
+    "ai": "Maaf, pengguna GAGAL!\nPenyebab utama error adalah bahwa Anda mungkin tidak memiliki perintah `unzip` di sistem Anda. Perintah `unzip` digunakan untuk mengekstrak file ZIP, tapi tampaknya perintah ini tidak berjalan dengan baik.\nUntuk memperbaikinya, Anda bisa mencoba menginstal perintah `unzip` di sistem Anda. Pastikan Anda memiliki `zip` dan `unzip` yang terinstal dengan menjalankan perintah:\n`sudo apt-get install zip unzip` (di Linux)\nAtau:\n`brew install unzip` (di macOS)\nSetelah itu, coba jalankan lagi `gradle` untuk melihat apakah error sudah hilang.",
+    "aiError": null,
+    "at": "2026-12-23T18:46:59.522Z"
   }
 ]
