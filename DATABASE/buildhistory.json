@@ -458,5 +458,15 @@
     "durationSec": 561,
     "fileName": "Auvalys-main.zip",
     "at": "2026-12-23T17:57:17.016Z"
+  },
+  {
+    "id": 1798051609946,
+    "userId": 6302463001,
+    "type": "kotlin",
+    "buildType": "release",
+    "status": "failed",
+    "runId": 51410176664,
+    "fileName": "Auvalys-main.zip",
+    "at": "2026-12-23T18:46:49.946Z"
   }
 ]
