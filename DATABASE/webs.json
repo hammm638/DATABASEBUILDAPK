@@ -1,12 +1,6 @@
 {
   "7523570109": [
     {
-      "name": "trucksimulatorjawa",
-      "provider": "vercel",
-      "url": "https://trucksimulatorjawa.vercel.app",
-      "createdAt": 1798063195644
-    },
-    {
       "name": "dyembro",
       "provider": "netlify",
       "url": "https://dyembro.netlify.app",
