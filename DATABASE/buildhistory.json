@@ -351,5 +351,15 @@
     "runId": 51297929515,
     "fileName": "Auvalys-main.zip",
     "at": "2026-12-23T09:28:24.322Z"
+  },
+  {
+    "id": 1798018654155,
+    "userId": 7523570109,
+    "type": "kotlin",
+    "buildType": "release",
+    "status": "failed",
+    "runId": 51299357438,
+    "fileName": "Auvalys-main.zip",
+    "at": "2026-12-23T09:37:34.155Z"
   }
 ]
