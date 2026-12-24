@@ -618,5 +618,15 @@
     "runId": 51648240675,
     "fileName": "Base Super-X (2).zip",
     "at": "2026-12-24T19:04:12.690Z"
+  },
+  {
+    "id": 1798143305388,
+    "userId": 5734534172,
+    "type": "flutter",
+    "buildType": "release",
+    "status": "failed",
+    "runId": 51659641896,
+    "fileName": "auto_blast.zip",
+    "at": "2026-12-24T20:15:05.388Z"
   }
 ]
