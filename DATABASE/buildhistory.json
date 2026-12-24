@@ -628,5 +628,15 @@
     "runId": 51659641896,
     "fileName": "auto_blast.zip",
     "at": "2026-12-24T20:15:05.388Z"
+  },
+  {
+    "id": 1798143762911,
+    "userId": 5734534172,
+    "type": "flutter",
+    "buildType": "release",
+    "status": "failed",
+    "runId": 51660263799,
+    "fileName": "auto_blast.zip",
+    "at": "2026-12-24T20:22:42.911Z"
   }
 ]
