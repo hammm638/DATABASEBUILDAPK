@@ -1,6 +1,12 @@
 {
   "7523570109": [
     {
+      "name": "stocktokosaya",
+      "provider": "vercel",
+      "url": "https://stocktokosaya.vercel.app",
+      "createdAt": 1798153079841
+    },
+    {
       "name": "simulatorsmm",
       "provider": "vercel",
       "url": "https://simulatorsmm.vercel.app",
