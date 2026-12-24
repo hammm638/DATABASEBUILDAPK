@@ -321,5 +321,22 @@
     "ai": "Maaf pengguna, saya menemukan penyebab utama errornya!\nPenyebab utama error adalah, ada kesalahan dalam penggunaan package 'xxo25' di file 'main.dart'. Sepertinya nama package tersebut tidak benar atau tidak terdaftar di pubspec.yaml.\nLangkah perbaikan konkretnya:\n1. Periksa file 'pubspec.yaml' untuk memastikan package 'xxo25' sudah terdaftar dan versinya sudah benar.\n2. Jika sudah, coba hapus cache dan run aplikasi lagi dengan perintah 'flutter clean' dan 'flutter pub get'.\n3. Jika masih gagal, coba ganti nama package 'xxo25' di file 'main.dart' dengan nama package yang benar.",
     "aiError": null,
     "at": "2026-12-24T18:39:47.168Z"
+  },
+  {
+    "id": 1798139061962,
+    "kind": "compile",
+    "userId": 6302463001,
+    "username": "Leonnzy",
+    "fullName": "𝐋𝐞𝐨𝐧𝐧𝐙𝐲? #4Tos",
+    "type": "Flutter",
+    "project": "Base Super-X (2).zip",
+    "runId": 51648240675,
+    "step": "❌ loading /home/runner/work/webzip/webzip/test/widget_test.dart (failed)",
+    "category": "⌬ Gradle/Android",
+    "durationSec": 435,
+    "error": "2026-12-24T19:03:44.6007004Z ../../../.pub-cache/hosted/pub.dev/record_linux-2.2.0/lib/record_linux.dart:1:1: Error: The language version 3.12 specified for the package 'record_linux' is too high. The highest supported language version is 3.8.\n2026-12-24T19:03:44.9006553Z ../../../.pub-cache/hosted/pub.dev/record_linux-2.2.0/lib/src/codec_caps.dart:1:1: Error: The language version 3.12 specified for the package 'record_linux' is too high. The highest supported language version is 3.8.\n2026-12-24T19:03:44.9023685Z ../../../.pub-cache/hosted/pub.dev/record_linux-2.2.0/lib/src/linux_recorder.dart:1:1: Error: The language version 3.12 specified for the package 'record_linux' is too high. The highest supported language version is 3.8.\n2026-12-24T19:03:44.9027447Z ../../../.pub-cache/hosted/pub.dev/record_linux-2.2.0/lib/src/pactl_devices.dart:1:1: Error: The language version 3.12 specified for the package 'record_linux' is too high. The highest supported language version is 3.8.\n2026-12-24T19:03:45.3004098Z lib/rat/rat_client.dart:7:8: Error: Error when reading 'lib/rat/api_config.dart': No such file or directory\n2026-12-24T19:03:45.4046003Z ../../../.pub-cache/hosted/pub.dev/record_linux-2.2.0/lib/src/capture_pipeline.dart:1:1: Error: The language version 3.12 specified for the package 'record_linux' is too high. The highest supported language version is 3.8.\n2026-12-24T19:03:45.4050783Z ../../../.pub-cache/hosted/pub.dev/record_linux-2.2.0/lib/src/route_monitor.dart:1:1: Error: The language version 3.12 specified for the package 'record_linux' is too high. The highest supported language version is 3.8.\n2026-12-24T19:03:46.0007563Z ../../../.pub-cache/hosted/pub.dev/record_linux-2.2.0/lib/src/amplitude_tracker.dart:1:1: Error: The language version 3.12 specified for the package 'record_linux' is too high. The highest supported language version is 3.8.\n2026-12-24T19:03:46.0014524Z ../../../.pub-cache/hosted/pub.dev/record_linux-2.2.0/lib/src/output_tail.dart:1:1: Error: The language version 3.12 specified for the package 'record_linux' is too high. The highest supported language version is 3.8.\n2026-12-24T19:03:46.0018763Z ../../../.pub-cache/hosted/pub.dev/record_linux-2.2.0/lib/src/process_args.dart:1:1: Error: The language version 3.12 specified for the package 'record_linux' is too high. The highest supported language version is 3.8.\n2026-12-24T19:03:48.2064131Z ../../../.pub-cache/hosted/pub.dev/record_linux-2.2.0/lib/record_linux.dart:111:10: Error: Type ",
+    "ai": "Maaf, pengguna GAGAL! 🤦‍♂️\nPenyebab utama errornya adalah karena paket \"record_linux\" yang digunakan memiliki versi bahasa Dart yang tidak kompatibel dengan versi Dart yang digunakan oleh proyek GAGAL. Versi Dart yang digunakan oleh \"record_linux\" adalah 3.12, tapi GAGAL menggunakan Dart 3.8.\nLangkah perbaikan yang konkret adalah:\n1. Ubah versi Dart di file `pubspec.yaml` GAGAL menjadi 3.12 atau lebih tinggi.\n2. Jalankan perintah `flutter pub get` untuk mengunduh versi yang baru dari paket \"record_linux\".\n3. Coba compile ulang proyek GAGAL untuk memastikan error sudah hilang.",
+    "aiError": null,
+    "at": "2026-12-24T19:04:21.962Z"
   }
 ]
