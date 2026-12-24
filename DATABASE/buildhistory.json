@@ -567,5 +567,15 @@
     "durationSec": 529,
     "fileName": "Auvalys-main.zip",
     "at": "2026-12-24T04:18:27.864Z"
+  },
+  {
+    "id": 1798089418585,
+    "userId": 7337925651,
+    "type": "flutter",
+    "buildType": "release",
+    "status": "failed",
+    "runId": 51514480288,
+    "fileName": "fixed_base_hybrid_auvalys.zip",
+    "at": "2026-12-24T05:16:58.585Z"
   }
 ]
