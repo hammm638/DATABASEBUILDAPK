@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:26:25.824Z",
+  "updatedAt": "2026-12-25T02:28:25.825Z",
   "totalUsers": 8,
   "buildSuccess": 41,
   "buildFailed": 20,
@@ -21,7 +21,7 @@
   },
   "failedErrorsLogged": 22,
   "blockedUsers": 0,
-  "resellers": 0,
+  "resellers": 1,
   "settings": {
     "maintenance": false,
     "antispam": {
