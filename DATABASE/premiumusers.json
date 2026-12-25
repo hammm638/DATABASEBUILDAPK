@@ -88,5 +88,16 @@
   },
   "maxBuilds": 10,
   "users": {},
-  "orders": {}
+  "orders": {
+    "INV0A72B94585A35303DC": {
+      "userId": 7523570109,
+      "chatId": "7523570109",
+      "days": 7,
+      "msgIds": [
+        1319,
+        1320
+      ],
+      "cancelled": true
+    }
+  }
 }
