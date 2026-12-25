@@ -6,11 +6,5 @@
   },
   "maxBuilds": 10,
   "users": {},
-  "orders": {
-    "INV98994351E66C097FE0": {
-      "userId": 8249036559,
-      "chatId": "8249036559",
-      "days": 1
-    }
-  }
+  "orders": {}
 }
