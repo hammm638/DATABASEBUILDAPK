@@ -682,5 +682,15 @@
     "durationSec": 612,
     "fileName": "Auvalys-main.zip",
     "at": "2026-12-25T19:05:00.941Z"
+  },
+  {
+    "id": 1798228942684,
+    "userId": 7523570109,
+    "type": "flutter",
+    "buildType": "release",
+    "status": "failed",
+    "runId": 51840386220,
+    "fileName": "qris_pay.zip",
+    "at": "2026-12-25T20:02:22.684Z"
   }
 ]
