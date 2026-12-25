@@ -89,12 +89,6 @@
   "maxBuilds": 10,
   "users": {},
   "orders": {
-    "INVB72455CD4458C0CDEB": {
-      "userId": 8249036559,
-      "chatId": "8249036559",
-      "days": 7,
-      "cancelled": true
-    },
     "INVD95234EDA9087ADC10": {
       "userId": 8249036559,
       "chatId": "8249036559",
