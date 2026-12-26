@@ -457,5 +457,22 @@
     "ai": "Maaf teman, saya temukan penyebab utama error tersebut adalah karena Flutter tidak bisa menemukan paket 'xxo25' yang digunakan di proyekmu. Ini biasanya disebabkan oleh kesalahan penulisan nama paket atau karena paket tersebut belum terinstal.\nUntuk perbaiki, silakan lakukan langkah-langkah berikut:\n1. Pastikan nama paket 'xxo25' sudah benar dan sesuai dengan nama paket yang ada di pub.dev.\n2. Jika sudah benar, silakan lakukan perintah 'flutter pub get' di terminal untuk menginstal paket yang dibutuhkan.\n3. Jika masih gagal, silakan cek file pubspec.yaml untuk memastikan paket 'xxo25' sudah terdaftar di sana.",
     "aiError": null,
     "at": "2026-12-26T02:05:32.734Z"
+  },
+  {
+    "id": 1798273507751,
+    "kind": "compile",
+    "userId": 6302463001,
+    "username": "Leonnzy",
+    "fullName": "𝐋𝐞𝐨𝐧𝐧𝐙𝐲? #4Tos",
+    "type": "Flutter",
+    "project": "Base Super-X (2).zip",
+    "runId": 51920814887,
+    "step": "❌ loading /home/runner/work/webzip/webzip/test/widget_test.dart (failed)",
+    "category": "⌬ Gradle/Android",
+    "durationSec": 370,
+    "error": "2026-12-26T08:19:40.9889186Z Cache not found for input keys: flutter-pub-linux-stable-3.32.8-x64-edada7c56edf4a183c1735310e123c7f923584f1-263039196856bdcb905dfe8c9e9d21c1bf94ddcc0b7540c3cc62f4449f2dbb6d\n2026-12-26T08:19:49.4637624Z     ! Unable to access driver information using 'eglinfo'.\n2026-12-26T08:19:49.4640180Z     • Android Studio not found; download from https://developer.android.com/studio/index.html\n2026-12-26T08:20:06.6006718Z org.gradle.jvmargs=-Xmx4G -XX:MaxMetaspaceSize=1G -XX:ReservedCodeCacheSize=256m -XX:+HeapDumpOnOutOfMemoryError\n2026-12-26T08:20:06.8192625Z (node:3474) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\n2026-12-26T08:21:44.2549332Z \u001b[36;1mERROR_FOUND=0\u001b[0m\n2026-12-26T08:21:44.2551112Z \u001b[36;1m    ERROR_FOUND=1\u001b[0m\n2026-12-26T08:21:44.2553956Z \u001b[36;1m      ERROR_FOUND=1\u001b[0m\n2026-12-26T08:21:44.2556601Z \u001b[36;1mif [ $ERROR_FOUND -eq 1 ]; then\u001b[0m\n2026-12-26T08:21:44.2561712Z \u001b[36;1m    ERROR_FOUND=1\u001b[0m\n2026-12-26T08:21:44.2562530Z \u001b[36;1mif [ $ERROR_FOUND -eq 1 ]; then\u001b[0m\n2026-12-26T08:21:44.3925981Z \u001b[36;1m# Hapus self-import \"import <package_sendiri>.R;\" yang sering bikin error\u001b[0m\n2026-12-26T08:21:44.3928039Z \u001b[36;1m        text = path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-26T08:21:44.3928420Z \u001b[36;1m    except Exception:\u001b[0m\n2026-12-26T08:21:44.3939562Z \u001b[36;1m    manifest_text = manifest_path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-26T08:21:44.3943156Z \u001b[36;1m    text = gradle_path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-26T08:21:44.4543728Z \u001b[36;1mcat \"$BUILD_GRADLE\" 2>/dev/null || echo \"(not found)\"\u001b[0m\n2026-12-26T08:21:44.4680777Z (not found)\n2026-12-26T08:21:52.7894966Z Error: Couldn't resolve the package 'xxo25' in 'package:xxo25/main.dart'.\n2026-12-26T08:21:52.8417187Z test/widget_test.dart:11:8: Error: Not found: 'package:xxo25/main.dart'\n2026-12-26T08:21:55.1565254Z test/widget_test.dart:16:35: Error: Couldn't find constructor 'MyApp'.\n2026-12-26T08:21:58.6354303Z ##[group]❌ loading /home/runner/work/webzip/webzip/test/widget_test.dart (failed)\n2026-12-26T08:21:58.6364861Z Failed to load \"/home/runner/work/webzip/webzip/test/widget_test.dart\":\n2026-12-26T08:21:58.6365681Z Compilation failed for testPath=/home/runner/work/webzip/webzip/test/widget_test.dart: Error: Couldn't resolve the package 'xxo2",
+    "ai": "Maaf, pengguna GAGAL! Kami bisa membantu kamu.\nPenyebab utama error yang terjadi adalah karena adanya masalah dengan driver GPU. Ketika kamu mencoba menjalankan aplikasi Flutter, sistem tidak bisa menemukan informasi tentang driver GPU, sehingga membuat proses kompilasi gagal.\nLangkah perbaikan yang konkret adalah:\n1. Pastikan kamu memiliki driver GPU yang terkini. Kamu bisa mendownloadnya dari situs resmi NVIDIA atau AMD, tergantung pada jenis GPU yang kamu gunakan.\n2. Jika kamu menggunakan Linux, pastikan kamu telah menginstal paket 'egl' dan 'egl-drivers' dengan perintah 'sudo apt-get install libegl1-mesa libegl1-mesa-dev'.\n3. Coba restart Android Studio dan ulangi proses kompilasi.",
+    "aiError": null,
+    "at": "2026-12-26T08:25:07.751Z"
   }
 ]
