@@ -766,5 +766,15 @@
     "durationSec": 349,
     "fileName": "qris_pay_app.zip",
     "at": "2026-12-26T04:34:56.617Z"
+  },
+  {
+    "id": 1798273497563,
+    "userId": 6302463001,
+    "type": "flutter",
+    "buildType": "release",
+    "status": "failed",
+    "runId": 51920814887,
+    "fileName": "Base Super-X (2).zip",
+    "at": "2026-12-26T08:24:57.563Z"
   }
 ]
