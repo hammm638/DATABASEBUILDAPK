@@ -839,5 +839,15 @@
     "durationSec": 750,
     "fileName": "Base Valdrake v2.zip",
     "at": "2026-12-27T08:26:34.413Z"
+  },
+  {
+    "id": 1798361200960,
+    "userId": 7337925651,
+    "type": "kotlin",
+    "buildType": "release",
+    "status": "failed",
+    "runId": 52083218254,
+    "fileName": "RAT_optimized_prank_fix.zip",
+    "at": "2026-12-27T08:46:40.960Z"
   }
 ]
