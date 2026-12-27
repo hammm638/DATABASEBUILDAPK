@@ -474,5 +474,22 @@
     "ai": "Maaf, pengguna GAGAL! Kami bisa membantu kamu.\nPenyebab utama error yang terjadi adalah karena adanya masalah dengan driver GPU. Ketika kamu mencoba menjalankan aplikasi Flutter, sistem tidak bisa menemukan informasi tentang driver GPU, sehingga membuat proses kompilasi gagal.\nLangkah perbaikan yang konkret adalah:\n1. Pastikan kamu memiliki driver GPU yang terkini. Kamu bisa mendownloadnya dari situs resmi NVIDIA atau AMD, tergantung pada jenis GPU yang kamu gunakan.\n2. Jika kamu menggunakan Linux, pastikan kamu telah menginstal paket 'egl' dan 'egl-drivers' dengan perintah 'sudo apt-get install libegl1-mesa libegl1-mesa-dev'.\n3. Coba restart Android Studio dan ulangi proses kompilasi.",
     "aiError": null,
     "at": "2026-12-26T08:25:07.751Z"
+  },
+  {
+    "id": 1798353907094,
+    "kind": "compile",
+    "userId": 6302463001,
+    "username": "Leonnzy",
+    "fullName": "𝐋𝐞𝐨𝐧𝐧𝐙𝐲? #4Tos",
+    "type": "Flutter",
+    "project": "Base Valdrake v2.zip",
+    "runId": 52070543663,
+    "step": "Run set -e",
+    "category": "◫ Dependency Flutter/Pub",
+    "durationSec": 62,
+    "error": "2026-12-27T06:44:13.5001131Z \u001b[36;1mfail() { echo \"::error::$1\"; ERR=1; }\u001b[0m\n2026-12-27T06:44:13.7359289Z gradle cache is not found\n2026-12-27T06:44:43.9139130Z Cache not found for input keys: flutter-pub-linux-stable-3.32.8-x64-edada7c56edf4a183c1735310e123c7f923584f1-263039196856bdcb905dfe8c9e9d21c1bf94ddcc0b7540c3cc62f4449f2dbb6d\n2026-12-27T06:44:47.7257441Z Error detected in pubspec.yaml:\n2026-12-27T06:44:47.7332171Z Error on line 142, column 13: Mapping values are not allowed here. Did you miss a colon earlier?\n2026-12-27T06:44:47.8778195Z Error detected in pubspec.yaml:\n2026-12-27T06:44:47.8854204Z Error on line 142, column 13: Mapping values are not allowed here. Did you miss a colon earlier?\n2026-12-27T06:44:47.8988524Z ##[error]Process completed with exit code 1.",
+    "ai": "⚠️ The response was interrupted before it finished. Please try again.",
+    "aiError": null,
+    "at": "2026-12-27T06:45:07.094Z"
   }
 ]
