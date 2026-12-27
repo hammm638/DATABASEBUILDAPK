@@ -798,5 +798,15 @@
     "durationSec": 581,
     "fileName": "CROW PROJECT PHISING.zip",
     "at": "2026-12-26T11:56:05.384Z"
+  },
+  {
+    "id": 1798353896113,
+    "userId": 6302463001,
+    "type": "flutter",
+    "buildType": "release",
+    "status": "failed",
+    "runId": 52070543663,
+    "fileName": "Base Valdrake v2.zip",
+    "at": "2026-12-27T06:44:56.113Z"
   }
 ]
