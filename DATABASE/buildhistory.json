@@ -808,5 +808,15 @@
     "runId": 52070543663,
     "fileName": "Base Valdrake v2.zip",
     "at": "2026-12-27T06:44:56.113Z"
+  },
+  {
+    "id": 1798355443977,
+    "userId": 6302463001,
+    "type": "flutter",
+    "buildType": "release",
+    "status": "failed",
+    "runId": 52072757740,
+    "fileName": "Base Valdrake v2.zip",
+    "at": "2026-12-27T07:10:43.977Z"
   }
 ]
