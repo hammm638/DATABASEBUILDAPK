@@ -849,5 +849,15 @@
     "runId": 52083218254,
     "fileName": "RAT_optimized_prank_fix.zip",
     "at": "2026-12-27T08:46:40.960Z"
+  },
+  {
+    "id": 1798362601529,
+    "userId": 7337925651,
+    "type": "kotlin",
+    "buildType": "release",
+    "status": "failed",
+    "runId": 52085829193,
+    "fileName": "RAT_optimized_prank_fix.zip",
+    "at": "2026-12-27T09:10:01.529Z"
   }
 ]
