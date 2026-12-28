@@ -923,5 +923,15 @@
     "runId": 52242311227,
     "fileName": "digitecid-kids-app.zip",
     "at": "2026-12-28T06:51:41.105Z"
+  },
+  {
+    "id": 1798441221390,
+    "userId": 7523570109,
+    "type": "flutter",
+    "buildType": "release",
+    "status": "failed",
+    "runId": 52243313645,
+    "fileName": "digitecid-kids-app-v2.zip",
+    "at": "2026-12-28T07:00:21.390Z"
   }
 ]
