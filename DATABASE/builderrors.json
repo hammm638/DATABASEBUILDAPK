@@ -576,5 +576,22 @@
     "ai": "**Penyebab Utama Error:**\nError ini terjadi karena Gradle cache tidak ditemukan. Gradle adalah manajer dependensi yang digunakan oleh Flutter untuk mengurus paket dan dependensi proyek Anda. Cache ini digunakan untuk mempercepat proses kompilasi dan pengiriman proyek, tetapi dalam kasus ini, Gradle tidak dapat mengakses informasi cache yang diperlukan.\n**Langkah Perbaikan yang Konkret:**\n1. **Hapus direktori .gradle:**\n   - Directori ini biasanya terletak di dalam direktori home Anda (`~/.gradle`).\n   - Hapus isi direktori ini untuk memaksa Gradle untuk membuat cache baru.\n2. **Hapus file .flutter-plugindart.bin:**\n   - File ini biasanya terletak di dalam direktori proyek Flutter Anda.\n   - Hapus file ini untuk memaksa Flutter untuk membuat cache baru.\n3. **Hapus direktori .pub-cache:**\n   - Directori ini biasanya terletak di dalam direktori home Anda (`~/.pub-cache`).\n   - Hapus isi direktori ini untuk memaksa pub (manajer dependensi Flutter) untuk membuat cache baru.\n4. **Hapus file pubspec.lock:**\n   - File ini terletak di dalam direktori proyek Flutter Anda.\n   - Hapus file ini untuk memaksa pub untuk merefresh dependensi proyek Anda.\n5. **Kemudian, coba kembali untuk membangun",
     "aiError": null,
     "at": "2026-12-27T09:39:11.721Z"
+  },
+  {
+    "id": 1798440711377,
+    "kind": "compile",
+    "userId": 7523570109,
+    "username": "digitecid_official",
+    "fullName": "Xylicz @Xylicz_official 𝗘𝗫 亗",
+    "type": "Flutter",
+    "project": "digitecid-kids-app.zip",
+    "runId": 52242311227,
+    "step": "Run case \"$APK_SIZE\" in",
+    "category": "⌬ Gradle/Android",
+    "durationSec": 240,
+    "error": "2026-12-28T06:48:04.6058578Z \u001b[36;1mfail() { echo \"::error::$1\"; ERR=1; }\u001b[0m\n2026-12-28T06:48:05.1774743Z gradle cache is not found\n2026-12-28T06:48:39.5829642Z     ! Unable to access driver information using 'eglinfo'.\n2026-12-28T06:48:39.5833108Z     • Android Studio not found; download from https://developer.android.com/studio/index.html\n2026-12-28T06:48:42.6982853Z (node:3278) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\n2026-12-28T06:50:28.4589354Z \u001b[36;1mERROR_FOUND=0\u001b[0m\n2026-12-28T06:50:28.4591685Z \u001b[36;1m    ERROR_FOUND=1\u001b[0m\n2026-12-28T06:50:28.4595370Z \u001b[36;1m      ERROR_FOUND=1\u001b[0m\n2026-12-28T06:50:28.4598912Z \u001b[36;1mif [ $ERROR_FOUND -eq 1 ]; then\u001b[0m\n2026-12-28T06:50:28.4605533Z \u001b[36;1m    ERROR_FOUND=1\u001b[0m\n2026-12-28T06:50:28.4606787Z \u001b[36;1mif [ $ERROR_FOUND -eq 1 ]; then\u001b[0m\n2026-12-28T06:50:28.5408995Z \u001b[36;1m# Hapus self-import \"import <package_sendiri>.R;\" yang sering bikin error\u001b[0m\n2026-12-28T06:50:28.5410907Z \u001b[36;1m        text = path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-28T06:50:28.5411287Z \u001b[36;1m    except Exception:\u001b[0m\n2026-12-28T06:50:28.5420606Z \u001b[36;1m    manifest_text = manifest_path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-28T06:50:28.5423767Z \u001b[36;1m    text = gradle_path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-28T06:50:28.5823999Z \u001b[36;1mcat \"$BUILD_GRADLE\" 2>/dev/null || echo \"(not found)\"\u001b[0m\n2026-12-28T06:50:28.5919051Z (not found)\n2026-12-28T06:51:29.9166821Z FAILURE: Build failed with an exception.\n2026-12-28T06:51:29.9286682Z Execution failed for task ':gradle:compileKotlin'.\n2026-12-28T06:51:29.9356445Z    > Compilation error. See log for more details\n2026-12-28T06:51:29.9716370Z BUILD FAILED in 58s\n2026-12-28T06:51:30.3431205Z Gradle task assembleRelease failed with exit code 1\n2026-12-28T06:51:30.3480486Z ##[error]Process completed with exit code 1.",
+    "ai": "Penyebabnya biasanya karena Gradle atau Android SDK belum terpasang di sistem kamu. Pastikan dulu instal Android Studio, lalu buka SDK Manager dan install semua komponen penting seperti Android SDK Platform, Build-Tools, dan Gradle. Kalau sudah, cek di `~/.gradle/caches` (Linux/Mac) atau `C:\\Users\\<user>\\.gradle\\caches` (Windows) apakah folder cache ada. Jika tidak, jalankan `flutter clean`, lalu `flutter pub get` dan coba `flutter doctor -v` untuk lihat error spesifik. Biasanya ini saja yang bikin error \"gradle cache is not found\".",
+    "aiError": null,
+    "at": "2026-12-28T06:51:51.377Z"
   }
 ]
