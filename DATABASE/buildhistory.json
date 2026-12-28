@@ -913,5 +913,15 @@
     "durationSec": 462,
     "fileName": "qris_pay_app.zip",
     "at": "2026-12-28T03:00:59.524Z"
+  },
+  {
+    "id": 1798440701105,
+    "userId": 7523570109,
+    "type": "flutter",
+    "buildType": "release",
+    "status": "failed",
+    "runId": 52242311227,
+    "fileName": "digitecid-kids-app.zip",
+    "at": "2026-12-28T06:51:41.105Z"
   }
 ]
