@@ -944,5 +944,16 @@
     "durationSec": 496,
     "fileName": "digitecid-kids-app-v3.zip",
     "at": "2026-12-28T07:11:40.383Z"
+  },
+  {
+    "id": 1798443270307,
+    "userId": 7523570109,
+    "type": "flutter",
+    "buildType": "release",
+    "status": "success",
+    "runId": 52247767819,
+    "durationSec": 453,
+    "fileName": "digitecid-kids-app-v4.zip",
+    "at": "2026-12-28T07:34:30.307Z"
   }
 ]
