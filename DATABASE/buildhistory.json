@@ -977,5 +977,16 @@
     "durationSec": 435,
     "fileName": "digitecid-kids-app-v7.zip",
     "at": "2026-12-28T09:12:43.580Z"
+  },
+  {
+    "id": 1798489627032,
+    "userId": 7523570109,
+    "type": "web2apk",
+    "buildType": "release",
+    "status": "success",
+    "runId": 52378480293,
+    "durationSec": 158,
+    "fileName": null,
+    "at": "2026-12-28T20:27:07.032Z"
   }
 ]
