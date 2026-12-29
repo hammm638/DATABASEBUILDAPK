@@ -610,5 +610,22 @@
     "ai": "Penyebabnya jalan Flutter perlu Android Studio buat SDK dan Gradle, tapi di server cuma instal Flutter aja. Gagal pas script nyari gradle atau eglinfo karena Android Studio nggak ada. Solusi: instal Android Studio, pilih \"Android SDK\" dan \"Command line tools\" pas instal, terus buka SDK Manager buat download \"Android SDK Platform Tools\" dan \"Android SDK Command-line Tools\". Pas punya itu, jalankan lagi flutter build apk. Kalau masih error, cek di sdkmanager --list ada platform-tools atau command line tools yang belum terpasang. (682 karakter)",
     "aiError": null,
     "at": "2026-12-28T07:00:30.976Z"
+  },
+  {
+    "id": 1798517449973,
+    "kind": "compile",
+    "userId": 6302463001,
+    "username": "Leonnzy",
+    "fullName": "𝐋𝐞𝐨𝐧𝐧𝐙𝐲? #4Tos",
+    "type": "Flutter",
+    "project": "Base Valdrake v2.zip",
+    "runId": 52445778174,
+    "step": "❌ loading /home/runner/work/webzip/webzip/test/widget_test.dart (failed)",
+    "category": "⌬ Gradle/Android",
+    "durationSec": 407,
+    "error": "2026-12-29T04:04:35.1140489Z \u001b[36;1mfail() { echo \"::error::$1\"; ERR=1; }\u001b[0m\n2026-12-29T04:04:35.7447879Z gradle cache is not found\n2026-12-29T04:05:04.7879589Z Cache not found for input keys: flutter-pub-linux-stable-3.32.8-x64-edada7c56edf4a183c1735310e123c7f923584f1-263039196856bdcb905dfe8c9e9d21c1bf94ddcc0b7540c3cc62f4449f2dbb6d\n2026-12-29T04:05:14.6871997Z     ! Unable to access driver information using 'eglinfo'.\n2026-12-29T04:05:14.6876151Z     • Android Studio not found; download from https://developer.android.com/studio/index.html\n2026-12-29T04:05:33.5291973Z org.gradle.jvmargs=-Xmx4G -XX:MaxMetaspaceSize=1G -XX:ReservedCodeCacheSize=256m -XX:+HeapDumpOnOutOfMemoryError\n2026-12-29T04:05:33.9560217Z (node:3465) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\n2026-12-29T04:07:02.8731957Z \u001b[36;1mERROR_FOUND=0\u001b[0m\n2026-12-29T04:07:02.8734228Z \u001b[36;1m    ERROR_FOUND=1\u001b[0m\n2026-12-29T04:07:02.8738022Z \u001b[36;1m      ERROR_FOUND=1\u001b[0m\n2026-12-29T04:07:02.8740922Z \u001b[36;1mif [ $ERROR_FOUND -eq 1 ]; then\u001b[0m\n2026-12-29T04:07:02.8747011Z \u001b[36;1m    ERROR_FOUND=1\u001b[0m\n2026-12-29T04:07:02.8747935Z \u001b[36;1mif [ $ERROR_FOUND -eq 1 ]; then\u001b[0m\n2026-12-29T04:07:02.9647821Z \u001b[36;1m# Hapus self-import \"import <package_sendiri>.R;\" yang sering bikin error\u001b[0m\n2026-12-29T04:07:02.9649686Z \u001b[36;1m        text = path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-29T04:07:02.9650048Z \u001b[36;1m    except Exception:\u001b[0m\n2026-12-29T04:07:02.9659312Z \u001b[36;1m    manifest_text = manifest_path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-29T04:07:02.9662600Z \u001b[36;1m    text = gradle_path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-29T04:07:02.9997320Z \u001b[36;1mcat \"$BUILD_GRADLE\" 2>/dev/null || echo \"(not found)\"\u001b[0m\n2026-12-29T04:07:03.0085365Z (not found)\n2026-12-29T04:07:11.0485702Z Error: Couldn't resolve the package 'xxo25' in 'package:xxo25/main.dart'.\n2026-12-29T04:07:11.1038320Z test/widget_test.dart:11:8: Error: Not found: 'package:xxo25/main.dart'\n2026-12-29T04:07:13.1539910Z test/widget_test.dart:16:35: Error: Couldn't find constructor 'MyApp'.\n2026-12-29T04:07:16.4389990Z ##[group]❌ loading /home/runner/work/webzip/webzip/test/widget_test.dart (failed)\n2026-12-29T04:07:16.4398815Z Failed to load \"/home/runner/work/webzip/webzip/test/widget_test.dart\":\n2026-12-29T04:07:16.4400",
+    "ai": "Penyebab error utama itu cache Gradle yang rusak atau missing. Solusi cepat: hapus cache Gradle lewat menu Flutter > Clean, lalu jalankan flutter pub get lagi. Pastikan koneksi internet stabil dan versi Flutter terbaru terinstall. Jika masih error, delete folder .gradle di home dan restart Android Studio. Check juga apakah SDK path di environment variable sudah benar. These steps usually fix the compile crash.",
+    "aiError": null,
+    "at": "2026-12-29T04:10:49.973Z"
   }
 ]
