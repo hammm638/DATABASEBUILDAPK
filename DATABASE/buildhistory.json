@@ -999,5 +999,16 @@
     "durationSec": 574,
     "fileName": "qris_pay_app.zip",
     "at": "2026-12-28T20:42:43.892Z"
+  },
+  {
+    "id": 1798510237936,
+    "userId": 6302463001,
+    "type": "flutter",
+    "buildType": "release",
+    "status": "success",
+    "runId": 52429835606,
+    "durationSec": 496,
+    "fileName": "ART PANEL.zip",
+    "at": "2026-12-29T02:10:37.936Z"
   }
 ]
