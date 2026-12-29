@@ -1021,5 +1021,15 @@
     "durationSec": 645,
     "fileName": "ART UPDATE (1).zip",
     "at": "2026-12-29T03:15:30.937Z"
+  },
+  {
+    "id": 1798517439608,
+    "userId": 6302463001,
+    "type": "flutter",
+    "buildType": "release",
+    "status": "failed",
+    "runId": 52445778174,
+    "fileName": "Base Valdrake v2.zip",
+    "at": "2026-12-29T04:10:39.608Z"
   }
 ]
