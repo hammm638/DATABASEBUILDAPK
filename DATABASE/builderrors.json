@@ -627,5 +627,22 @@
     "ai": "Penyebab error utama itu cache Gradle yang rusak atau missing. Solusi cepat: hapus cache Gradle lewat menu Flutter > Clean, lalu jalankan flutter pub get lagi. Pastikan koneksi internet stabil dan versi Flutter terbaru terinstall. Jika masih error, delete folder .gradle di home dan restart Android Studio. Check juga apakah SDK path di environment variable sudah benar. These steps usually fix the compile crash.",
     "aiError": null,
     "at": "2026-12-29T04:10:49.973Z"
+  },
+  {
+    "id": 1798660344914,
+    "kind": "compile",
+    "userId": 6302463001,
+    "username": "Leonnzy",
+    "fullName": "𝐋𝐞𝐨𝐧𝐧𝐙𝐲? #4Tos",
+    "type": "Flutter",
+    "project": "Base Valdrake v2.zip",
+    "runId": 52826246099,
+    "step": "Run case \"$APK_SIZE\" in",
+    "category": "⌬ Gradle/Android",
+    "durationSec": 492,
+    "error": "2026-12-30T19:44:48.7153061Z \u001b[36;1mfail() { echo \"::error::$1\"; ERR=1; }\u001b[0m\n2026-12-30T19:44:49.2463479Z (node:2333) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\n2026-12-30T19:47:15.0896834Z Cache not found for input keys: flutter-linux-stable-3.32.8-x64-edada7c56edf4a183c1735310e123c7f923584f1\n2026-12-30T19:47:59.3232074Z     ! Unable to access driver information using 'eglinfo'.\n2026-12-30T19:47:59.3233663Z     • Android Studio not found; download from https://developer.android.com/studio/index.html\n2026-12-30T19:48:03.2218352Z org.gradle.jvmargs=-Xmx4G -XX:MaxMetaspaceSize=1G -XX:ReservedCodeCacheSize=256m -XX:+HeapDumpOnOutOfMemoryError\n2026-12-30T19:48:03.6124342Z (node:3223) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\n2026-12-30T19:51:07.4433155Z \u001b[36;1mERROR_FOUND=0\u001b[0m\n2026-12-30T19:51:07.4434843Z \u001b[36;1m    ERROR_FOUND=1\u001b[0m\n2026-12-30T19:51:07.4437455Z \u001b[36;1m      ERROR_FOUND=1\u001b[0m\n2026-12-30T19:51:07.4440021Z \u001b[36;1mif [ $ERROR_FOUND -eq 1 ]; then\u001b[0m\n2026-12-30T19:51:07.4444600Z \u001b[36;1m    ERROR_FOUND=1\u001b[0m\n2026-12-30T19:51:07.4445331Z \u001b[36;1mif [ $ERROR_FOUND -eq 1 ]; then\u001b[0m\n2026-12-30T19:51:07.5199490Z \u001b[36;1m# Hapus self-import \"import <package_sendiri>.R;\" yang sering bikin error\u001b[0m\n2026-12-30T19:51:07.5200855Z \u001b[36;1m        text = path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-30T19:51:07.5201132Z \u001b[36;1m    except Exception:\u001b[0m\n2026-12-30T19:51:07.5207492Z \u001b[36;1m    manifest_text = manifest_path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-30T19:51:07.5210094Z \u001b[36;1m    text = gradle_path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-30T19:51:07.5514655Z \u001b[36;1mcat \"$BUILD_GRADLE\" 2>/dev/null || echo \"(not found)\"\u001b[0m\n2026-12-30T19:51:07.5616925Z (not found)\n2026-12-30T19:52:01.3757225Z lib/musik_ui.dart:75:44: Error: Required named parameter 'listBugGroup' must be provided.\n2026-12-30T19:52:08.2757503Z Target kernel_snapshot_program failed: Exception\n2026-12-30T19:52:08.3776503Z FAILURE: Build failed with an exception.\n2026-12-30T19:52:08.3777776Z Execution failed for task ':app:compileFlutterBuildRelease'.\n2026-12-30T19:52:08.3782211Z BUILD FAILED in 56s\n2026",
+    "ai": "Penyebab utama error: cache Flutter Linux yang rusak atau tidak cocok, menyebabkan build gagal karena file yang hilang saat extract. Ini ilang karena versi build tidak sesuai atau cache rusak.\nLangkah perbaikan: Hapus cache Flutter dengan `flutter clean` lalu jalankan `flutter clean && flutter pub cache repair` atau hapus folder `flutter/.pub-cache` manual. Pastikan versi Flutter cocok dengan `flutter --version`. Jika masih error, cek path folder dan jalankan ulang build. Solusi cepat: upgrade Flutter ke versi terbaru atau reset cache. Pastikan instalasi tidak rusak, cari di `flutter/bin/cache` atau gunakan cache baru. Fix ini biasanya bikin build jalan lagi. (698 karakter)",
+    "aiError": null,
+    "at": "2026-12-30T19:52:24.914Z"
   }
 ]
