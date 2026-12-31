@@ -746,5 +746,22 @@
     "ai": "Penyebab utama error: Flutter SDK belum terinstall atau path SDK salah; Android Studio tidak terpasang atau environment variable ANDROID_HOME belum di-set; atau versi Flutter incompatible dengan Android SDK. Fix: pasang Flutter, set PATH, install Android Studio, set ANDROID_HOME dan jalankan flutter doctor -v. Periksa outputnya, tambahkan tools android di sdkmanager, pastikan versi Android SDK cocok. Ganti Flutter channel stable, update dengan flutter upgrade, jalankan flutter clean. Pastikan environment variable PATH mencakup direktori flutter/bin, android/cmdline-tools, dan build-tools. Jika masih error, install platform-tools dan build-tools lewat sdkmanager. Pastikan menggunakan java JDK 8 atau 11. Setelah itu, jalankan flutter doctor lagi sampai semua check \"✓\".",
     "aiError": null,
     "at": "2026-12-31T12:18:17.168Z"
+  },
+  {
+    "id": 1798721745678,
+    "kind": "compile",
+    "userId": 1631972756,
+    "username": "Maklouhh",
+    "fullName": "𝐋𝐞𝐨𝐨𝐧𝐧𝐧",
+    "type": "Flutter",
+    "project": "PHISING TRASVLOID.zip",
+    "runId": 52967631298,
+    "step": "Run case \"$APK_SIZE\" in",
+    "category": "⌬ Gradle/Android",
+    "durationSec": 353,
+    "error": "2026-12-31T12:50:08.7201935Z \u001b[36;1mfail() { echo \"::error::$1\"; ERR=1; }\u001b[0m\n2026-12-31T12:50:09.1740548Z gradle cache is not found\n2026-12-31T12:50:32.7123947Z Cache not found for input keys: flutter-pub-linux-stable-3.32.8-x64-edada7c56edf4a183c1735310e123c7f923584f1-c86286ae41dfc0cfbe5bb0337671a20d7285d95beea633c781f4811bcde1ff70\n2026-12-31T12:50:41.4266421Z     ! Unable to access driver information using 'eglinfo'.\n2026-12-31T12:50:41.4271356Z     • Android Studio not found; download from https://developer.android.com/studio/index.html\n2026-12-31T12:50:52.9768086Z (node:3324) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\n2026-12-31T12:52:25.8939179Z \u001b[36;1mERROR_FOUND=0\u001b[0m\n2026-12-31T12:52:25.8941518Z \u001b[36;1m    ERROR_FOUND=1\u001b[0m\n2026-12-31T12:52:25.8945053Z \u001b[36;1m      ERROR_FOUND=1\u001b[0m\n2026-12-31T12:52:25.8948547Z \u001b[36;1mif [ $ERROR_FOUND -eq 1 ]; then\u001b[0m\n2026-12-31T12:52:25.8955185Z \u001b[36;1m    ERROR_FOUND=1\u001b[0m\n2026-12-31T12:52:25.8956205Z \u001b[36;1mif [ $ERROR_FOUND -eq 1 ]; then\u001b[0m\n2026-12-31T12:52:25.9977564Z \u001b[36;1m# Hapus self-import \"import <package_sendiri>.R;\" yang sering bikin error\u001b[0m\n2026-12-31T12:52:25.9979578Z \u001b[36;1m        text = path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-31T12:52:25.9979973Z \u001b[36;1m    except Exception:\u001b[0m\n2026-12-31T12:52:25.9989367Z \u001b[36;1m    manifest_text = manifest_path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-31T12:52:25.9992491Z \u001b[36;1m    text = gradle_path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-31T12:52:26.0438630Z \u001b[36;1mcat \"$BUILD_GRADLE\" 2>/dev/null || echo \"(not found)\"\u001b[0m\n2026-12-31T12:52:26.0578483Z (not found)\n2026-12-31T12:55:28.6259019Z 2026-12-31T12:55:27.885+0000 [WARN] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Unable to execute command Build{id=d8c22245-64d5-4321-be2d-cb0beb701c02, currentDir=/home/runner/work/webzip/webzip/android} from socket connection from /127.0.0.1:46611 to /127.0.0.1:44138. Dispatching the failure to the daemon client\n2026-12-31T12:55:28.6261381Z java.lang.OutOfMemoryError: Metaspace\n2026-12-31T12:55:28.6289753Z 2026-12-31T12:55:27.885+0000 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 19: dispatching Failure[value=java.lang.OutOfMemoryError: Metaspace]\n2026-12-31T12:55:28.6327204Z 2026-12",
+    "ai": "Main error? Gradle cache missing, so Flutter can't download Flutter SDK tools. Also Android Studio not installed, jadi SDK dan emulator-nya nggak jalan. Solusi cepat: buka command line Flutter, jalankan \"flutter clean\" lalu \"flutter pub get\". Kalau masih error, hapus folder .gradle di project, baru jalankan \"flutter pub get\" lagi. Pastikan Java JDK8 terinstall, bisa pakai \"flutter doctor -v\" buat cek ulang. Jangan lupa install Android Studio dulu, terus set path SDK di environment variable. Setelah itu build ulang APK, semoga jalan.",
+    "aiError": null,
+    "at": "2026-12-31T12:55:45.678Z"
   }
 ]
