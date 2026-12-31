@@ -695,5 +695,22 @@
     "ai": "Penyebab utama error adalah Android Studio belum terpasang atau path SDK salah, jadi Flutter ngak bisa menjalankan perintah build APK. Solusi: install Android Studio, buka SDK Manager, pastikan lokasi SDK benar, lalu set env ANDROID_HOME/ANDROID_SDK_ROOT di .bashrc atau .zshrc, reload shell, cek dengan flutter doctor. Setelah itu jalankan flutter clean, flutter pub get, dan build lagi. Pastikan versi Flutter cocok dengan SDK Android yang terpasang. (327 karakter)",
     "aiError": null,
     "at": "2026-12-31T06:58:48.149Z"
+  },
+  {
+    "id": 1798717101215,
+    "kind": "compile",
+    "userId": 6302463001,
+    "username": "Leonnzy",
+    "fullName": "𝐋𝐞𝐨𝐧𝐧𝐙𝐲? #4Tos",
+    "type": "Flutter",
+    "project": "Base Valdrake v2.zip",
+    "runId": 52956881745,
+    "step": "Run case \"$APK_SIZE\" in",
+    "category": "⌬ Gradle/Android",
+    "durationSec": 380,
+    "error": "2026-12-31T11:32:13.7555202Z \u001b[36;1mfail() { echo \"::error::$1\"; ERR=1; }\u001b[0m\n2026-12-31T11:32:14.0285430Z (node:2159) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\n2026-12-31T11:34:35.5289072Z     ! Unable to access driver information using 'eglinfo'.\n2026-12-31T11:34:35.5291901Z     • Android Studio not found; download from https://developer.android.com/studio/index.html\n2026-12-31T11:34:38.8847401Z org.gradle.jvmargs=-Xmx4G -XX:MaxMetaspaceSize=1G -XX:ReservedCodeCacheSize=256m -XX:+HeapDumpOnOutOfMemoryError\n2026-12-31T11:34:39.1170178Z (node:3017) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\n2026-12-31T11:37:05.3804162Z \u001b[36;1mERROR_FOUND=0\u001b[0m\n2026-12-31T11:37:05.3805798Z \u001b[36;1m    ERROR_FOUND=1\u001b[0m\n2026-12-31T11:37:05.3808439Z \u001b[36;1m      ERROR_FOUND=1\u001b[0m\n2026-12-31T11:37:05.3810961Z \u001b[36;1mif [ $ERROR_FOUND -eq 1 ]; then\u001b[0m\n2026-12-31T11:37:05.3815674Z \u001b[36;1m    ERROR_FOUND=1\u001b[0m\n2026-12-31T11:37:05.3816393Z \u001b[36;1mif [ $ERROR_FOUND -eq 1 ]; then\u001b[0m\n2026-12-31T11:37:05.5500372Z \u001b[36;1m# Hapus self-import \"import <package_sendiri>.R;\" yang sering bikin error\u001b[0m\n2026-12-31T11:37:05.5502231Z \u001b[36;1m        text = path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-31T11:37:05.5502575Z \u001b[36;1m    except Exception:\u001b[0m\n2026-12-31T11:37:05.5510030Z \u001b[36;1m    manifest_text = manifest_path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-31T11:37:05.5512423Z \u001b[36;1m    text = gradle_path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-31T11:37:05.5898643Z \u001b[36;1mcat \"$BUILD_GRADLE\" 2>/dev/null || echo \"(not found)\"\u001b[0m\n2026-12-31T11:37:05.6001954Z (not found)\n2026-12-31T11:37:57.0182350Z lib/dashboard_page.dart:1178:22: Error: The method 'DeviceDashboardPage' isn't defined for the class '_DashboardPageState'.\n2026-12-31T11:38:05.0180264Z Target kernel_snapshot_program failed: Exception\n2026-12-31T11:38:05.1181071Z FAILURE: Build failed with an exception.\n2026-12-31T11:38:05.1181853Z Execution failed for task ':app:compileFlutterBuildRelease'.\n2026-12-31T11:38:05.1184728Z BUILD FAILED in 54s\n2026-12-31T11:38:05.6293837Z Gradle task assembleRelease failed with exit code 1\n2026-12-31T11:38:05.633",
+    "ai": "Penyebab utama error: Flutter SDK atau Android Gradle SDK belum terinstal lengkap, atau ANDROID_HOME/JAVA_HOME salah. Solusi: 1. Pasang Flutter SDK dan Android SDK via SDK Manager. 2. Set path di .bashrc: export JAVA_HOME=$(/usr/libexec/java_home -v 11) dan export ANDROID_HOME=$HOME/Library/Android/sdk. 3. Jalankan flutter doctor --android-licenses, pastikan Android Studio terdeteksi. 4. Tambahkan dependensi di android/app/build.gradle: compileSdkVersion 33, buildToolsVersion \"33.0.2\". 5. Run flutter clean lalu flutter pub get. Pastikan versi Gradle di project sesuai SDK Manager. Jika masih error, cek log paling atas untuk detail SDK yang tidak ditemukan.",
+    "aiError": null,
+    "at": "2026-12-31T11:38:21.215Z"
   }
 ]
