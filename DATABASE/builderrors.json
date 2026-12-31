@@ -678,5 +678,22 @@
     "ai": "Ada masalah di Gradle atau dependensi Android SDK yang rusak atau versi Kotlin yang belum cocok. Cek dulu file build.gradle (module app) dan pastikan semua repository dan versi dependency (seperti com.android.tools.build:gradle) sesuai sama versi SDK yang terinstall. Kalau masih error, buka Android Studio >> SDK Manager, update SDK Command Line Tools sampai terbaru, lalu jalankan clean dan rebuild project. Jangan lupa restart IDE setelah update. (698 karakter)",
     "aiError": null,
     "at": "2026-12-31T05:47:50.268Z"
+  },
+  {
+    "id": 1798700328149,
+    "kind": "compile",
+    "userId": 6302463001,
+    "username": "Leonnzy",
+    "fullName": "𝐋𝐞𝐨𝐧𝐧𝐙𝐲? #4Tos",
+    "type": "Flutter",
+    "project": "Base Valdrake v2.zip",
+    "runId": 52919120335,
+    "step": "Run case \"$APK_SIZE\" in",
+    "category": "⌬ Gradle/Android",
+    "durationSec": 323,
+    "error": "2026-12-31T06:53:36.4572606Z \u001b[36;1mfail() { echo \"::error::$1\"; ERR=1; }\u001b[0m\n2026-12-31T06:53:36.9768401Z (node:2362) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\n2026-12-31T06:55:27.5088737Z     ! Unable to access driver information using 'eglinfo'.\n2026-12-31T06:55:27.5093088Z     • Android Studio not found; download from https://developer.android.com/studio/index.html\n2026-12-31T06:55:34.0366550Z org.gradle.jvmargs=-Xmx4G -XX:MaxMetaspaceSize=1G -XX:ReservedCodeCacheSize=256m -XX:+HeapDumpOnOutOfMemoryError\n2026-12-31T06:55:34.3926587Z (node:3264) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\n2026-12-31T06:57:21.8174783Z \u001b[36;1mERROR_FOUND=0\u001b[0m\n2026-12-31T06:57:21.8177145Z \u001b[36;1m    ERROR_FOUND=1\u001b[0m\n2026-12-31T06:57:21.8180802Z \u001b[36;1m      ERROR_FOUND=1\u001b[0m\n2026-12-31T06:57:21.8184427Z \u001b[36;1mif [ $ERROR_FOUND -eq 1 ]; then\u001b[0m\n2026-12-31T06:57:21.8191193Z \u001b[36;1m    ERROR_FOUND=1\u001b[0m\n2026-12-31T06:57:21.8193120Z \u001b[36;1mif [ $ERROR_FOUND -eq 1 ]; then\u001b[0m\n2026-12-31T06:57:21.9461772Z \u001b[36;1m# Hapus self-import \"import <package_sendiri>.R;\" yang sering bikin error\u001b[0m\n2026-12-31T06:57:21.9464077Z \u001b[36;1m        text = path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-31T06:57:21.9464464Z \u001b[36;1m    except Exception:\u001b[0m\n2026-12-31T06:57:21.9473934Z \u001b[36;1m    manifest_text = manifest_path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-31T06:57:21.9477133Z \u001b[36;1m    text = gradle_path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-31T06:57:21.9926552Z \u001b[36;1mcat \"$BUILD_GRADLE\" 2>/dev/null || echo \"(not found)\"\u001b[0m\n2026-12-31T06:57:22.0061509Z (not found)\n2026-12-31T06:58:13.9800950Z lib/tools_gateway.dart:186:9: Error: Expected ']' before this.\n2026-12-31T06:58:18.3799733Z lib/tools_gateway.dart:186:5: Error: Undefined name 'icon'.\n2026-12-31T06:58:31.1802438Z Target kernel_snapshot_program failed: Exception\n2026-12-31T06:58:31.2831533Z FAILURE: Build failed with an exception.\n2026-12-31T06:58:31.2833615Z Execution failed for task ':app:compileFlutterBuildRelease'.\n2026-12-31T06:58:31.2840814Z BUILD FAILED in 1m 2s\n2026-12-31T06:58:31.7468454Z Gradle task assembleRelease failed with exit ",
+    "ai": "Penyebab utama error adalah Android Studio belum terpasang atau path SDK salah, jadi Flutter ngak bisa menjalankan perintah build APK. Solusi: install Android Studio, buka SDK Manager, pastikan lokasi SDK benar, lalu set env ANDROID_HOME/ANDROID_SDK_ROOT di .bashrc atau .zshrc, reload shell, cek dengan flutter doctor. Setelah itu jalankan flutter clean, flutter pub get, dan build lagi. Pastikan versi Flutter cocok dengan SDK Android yang terpasang. (327 karakter)",
+    "aiError": null,
+    "at": "2026-12-31T06:58:48.149Z"
   }
 ]
