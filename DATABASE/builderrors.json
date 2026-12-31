@@ -661,5 +661,22 @@
     "ai": "Penyebab utama error GAGAL itu biasanya karena Android Studio atau SDK belum terpasang, atau environment variables (JAVA_HOME, ANDROID_HOME) salah. Pastikan Android Studio terinstall, SDK di download, dan set path di .bashrc atau .zshrc. Cek lagi command `flutter doctor` buat lihat detail.\nLangkah perbaikan: 1) Unduh Android Studio dari site resmi, install SDK dan Command Line Tools. 2) Set environment variables: export JAVA_HOME=$(dirname $(dirname $(which java))), export ANDROID_HOME=$HOME/Android/Sdk, export PATH=$PATH:$ANDROID_HOME/platform-tools:$ANDROID_HOME/tools. 3) Jalankan `flutter doctor -v` ulang. Kalau masih error, cek di log output yang lebih detail. Pastikan semua component Flutter, Android, dan Xcode (kalau iOS) terinstall. Jangan lupa restart terminal setelah ubah path. (698 karakter)",
     "aiError": null,
     "at": "2026-12-31T04:45:14.788Z"
+  },
+  {
+    "id": 1798696070268,
+    "kind": "compile",
+    "userId": 6302463001,
+    "username": "Leonnzy",
+    "fullName": "𝐋𝐞𝐨𝐧𝐧𝐙𝐲? #4Tos",
+    "type": "Flutter",
+    "project": "Base Valdrake v2.zip",
+    "runId": 52910140115,
+    "step": "Run case \"$APK_SIZE\" in",
+    "category": "⌬ Gradle/Android",
+    "durationSec": 441,
+    "error": "2026-12-31T05:40:36.5539722Z \u001b[36;1mfail() { echo \"::error::$1\"; ERR=1; }\u001b[0m\n2026-12-31T05:40:37.0235756Z (node:2159) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\n2026-12-31T05:43:31.3964925Z     ! Unable to access driver information using 'eglinfo'.\n2026-12-31T05:43:31.3967331Z     • Android Studio not found; download from https://developer.android.com/studio/index.html\n2026-12-31T05:43:35.1113180Z org.gradle.jvmargs=-Xmx4G -XX:MaxMetaspaceSize=1G -XX:ReservedCodeCacheSize=256m -XX:+HeapDumpOnOutOfMemoryError\n2026-12-31T05:43:35.4934410Z (node:3020) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\n2026-12-31T05:46:20.5633618Z \u001b[36;1mERROR_FOUND=0\u001b[0m\n2026-12-31T05:46:20.5635599Z \u001b[36;1m    ERROR_FOUND=1\u001b[0m\n2026-12-31T05:46:20.5638686Z \u001b[36;1m      ERROR_FOUND=1\u001b[0m\n2026-12-31T05:46:20.5641699Z \u001b[36;1mif [ $ERROR_FOUND -eq 1 ]; then\u001b[0m\n2026-12-31T05:46:20.5647279Z \u001b[36;1m    ERROR_FOUND=1\u001b[0m\n2026-12-31T05:46:20.5648198Z \u001b[36;1mif [ $ERROR_FOUND -eq 1 ]; then\u001b[0m\n2026-12-31T05:46:20.6664891Z \u001b[36;1m# Hapus self-import \"import <package_sendiri>.R;\" yang sering bikin error\u001b[0m\n2026-12-31T05:46:20.6666543Z \u001b[36;1m        text = path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-31T05:46:20.6666862Z \u001b[36;1m    except Exception:\u001b[0m\n2026-12-31T05:46:20.6674685Z \u001b[36;1m    manifest_text = manifest_path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-31T05:46:20.6677435Z \u001b[36;1m    text = gradle_path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2026-12-31T05:46:20.7027370Z \u001b[36;1mcat \"$BUILD_GRADLE\" 2>/dev/null || echo \"(not found)\"\u001b[0m\n2026-12-31T05:46:20.7143539Z (not found)\n2026-12-31T05:47:12.6324682Z lib/tools_gateway.dart:182:16: Error: Too many positional arguments: 0 allowed, but 1 found.\n2026-12-31T05:47:13.7324783Z lib/dashboard_page.dart:1181:31: Error: Required named parameter 'username' must be provided.\n2026-12-31T05:47:22.8327223Z Target kernel_snapshot_program failed: Exception\n2026-12-31T05:47:22.9340932Z FAILURE: Build failed with an exception.\n2026-12-31T05:47:22.9342636Z Execution failed for task ':app:compileFlutterBuildRelease'.\n2026-12-31T05:47:22.9348257Z BUILD FAILED in 56s\n2026-12-31T0",
+    "ai": "Ada masalah di Gradle atau dependensi Android SDK yang rusak atau versi Kotlin yang belum cocok. Cek dulu file build.gradle (module app) dan pastikan semua repository dan versi dependency (seperti com.android.tools.build:gradle) sesuai sama versi SDK yang terinstall. Kalau masih error, buka Android Studio >> SDK Manager, update SDK Command Line Tools sampai terbaru, lalu jalankan clean dan rebuild project. Jangan lupa restart IDE setelah update. (698 karakter)",
+    "aiError": null,
+    "at": "2026-12-31T05:47:50.268Z"
   }
 ]
