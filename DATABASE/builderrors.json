@@ -763,5 +763,22 @@
     "ai": "Main error? Gradle cache missing, so Flutter can't download Flutter SDK tools. Also Android Studio not installed, jadi SDK dan emulator-nya nggak jalan. Solusi cepat: buka command line Flutter, jalankan \"flutter clean\" lalu \"flutter pub get\". Kalau masih error, hapus folder .gradle di project, baru jalankan \"flutter pub get\" lagi. Pastikan Java JDK8 terinstall, bisa pakai \"flutter doctor -v\" buat cek ulang. Jangan lupa install Android Studio dulu, terus set path SDK di environment variable. Setelah itu build ulang APK, semoga jalan.",
     "aiError": null,
     "at": "2026-12-31T12:55:45.678Z"
+  },
+  {
+    "id": 1798789990054,
+    "kind": "compile",
+    "userId": 8232854567,
+    "username": "Imrizzsnji",
+    "fullName": "ZURAXXX RIZZ",
+    "type": "Kotlin (Gradle)",
+    "project": "SpaceWar_3D_Analog_OnFoot_AndroidStudio.zip",
+    "runId": 53109300715,
+    "step": "Run set -eo pipefail",
+    "category": "⌬ Gradle/Android",
+    "durationSec": 103,
+    "error": "2027-01-01T07:51:28.1677841Z \u001b[36;1m[ \"$OK\" = 1 ] || { echo \"::error::Gagal download ZIP dari release $TAG.\"; exit 1; }\u001b[0m\n2027-01-01T07:51:31.3797545Z \u001b[36;1m[ \"$COUNT\" -eq 1 ] || { echo \"::error::Release harus berisi tepat 1 ZIP (ada $COUNT).\"; exit 1; }\u001b[0m\n2027-01-01T07:51:31.3797943Z \u001b[36;1munzip -tq ./*.zip || { echo \"::error::ZIP rusak atau berpassword.\"; exit 1; }\u001b[0m\n2027-01-01T07:51:31.4317832Z No errors detected in compressed data of ./SpaceWar_3D_Analog_OnFoot_AndroidStudio.zip.\n2027-01-01T07:51:31.4388890Z \u001b[36;1m  [ -z \"$BG\" ] && { echo \"::error::settings.gradle / build.gradle tidak ditemukan di ZIP. Ini bukan project Android Gradle.\"; exit 1; }\u001b[0m\n2027-01-01T07:51:31.4550829Z \u001b[36;1mfail() { echo \"::error::$1\"; ERR=1; }\u001b[0m\n2027-01-01T07:52:31.9527481Z > Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED\n2027-01-01T07:52:40.1654612Z e: The daemon has terminated unexpectedly on startup attempt #1 with error code: 0. The daemon process output:\n2027-01-01T07:52:48.4534265Z FAILURE: Build failed with an exception.\n2027-01-01T07:52:48.4591871Z Execution failed for task ':app:compileReleaseKotlin'.\n2027-01-01T07:52:48.4664474Z    > Compilation error. See log for more details\n2027-01-01T07:52:48.4683474Z * Exception is:\n2027-01-01T07:52:48.4683996Z org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':app:compileReleaseKotlin'.\n2027-01-01T07:52:48.4694343Z \tat org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)\n2027-01-01T07:52:48.4748965Z Caused by: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionException: A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction\n2027-01-01T07:52:48.5030906Z \tat org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)\n2027-01-01T07:52:48.5056663Z Caused by: org.jetbrains.kotlin.gradle.tasks.CompilationErrorException: Compilation error. See log for more details\n2027-01-01T07:52:48.5057609Z \tat org.jetbrains.kotlin.gradle.tasks.TasksUtilsKt.throwExceptionIfCompilationFailed(tasksUtils.kt:21)\n2027-01-01T07:52:48.5188486Z BUILD FAILED in 1m 3s\n2027-01-01T07:52:48.8825530Z ##[error]Process completed with exit code 1.\n2027-01-01T07:52:49.3956000Z (node:2878) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use th",
+    "ai": "Penyebab utamanya karena script Android Studio bundle harus diisi dengan nama build.gradle (bisa build.gradle atau build.gradle.kts), tapi kamu mungkin salah isi nama atau formatnya. Pastikan file gradle di dalam ZIP benar-benar bernama build.gradle atau .kts, dan di dalamnya ada dependency com.android.application atau com.android.library.\nLangkah perbaikinya: cek dulu nama file gradle di dalam ZIP (unzip -l *.zip | grep gradle). Nanti rename atau edit file tersebut jadi build.gradle. Jika ada, buka dan pastikan di bagian top ada plugin 'com.android.application' atau 'com.android.library', terus aktifkan android block dan compileSdk sesuai versi yang kamu pakai. Setelah benar, ZIP akan jalan. Jangan lupa hapus ZIP setelah selesai. Karena ini masalah umum, pastikan struktur proyek sesuai pattern yang diharapkan. (698 karakter)",
+    "aiError": null,
+    "at": "2027-01-01T07:53:10.054Z"
   }
 ]
