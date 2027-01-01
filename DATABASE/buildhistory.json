@@ -1221,5 +1221,15 @@
     "durationSec": 111,
     "fileName": "SpaceWar_AndroidStudio_FIXED.zip",
     "at": "2027-01-01T06:54:15.599Z"
+  },
+  {
+    "id": 1798789979052,
+    "userId": 8232854567,
+    "type": "kotlin",
+    "buildType": "release",
+    "status": "failed",
+    "runId": 53109300715,
+    "fileName": "SpaceWar_3D_Analog_OnFoot_AndroidStudio.zip",
+    "at": "2027-01-01T07:52:59.052Z"
   }
 ]
