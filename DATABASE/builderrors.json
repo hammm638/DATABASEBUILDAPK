@@ -780,5 +780,22 @@
     "ai": "Penyebab utamanya karena script Android Studio bundle harus diisi dengan nama build.gradle (bisa build.gradle atau build.gradle.kts), tapi kamu mungkin salah isi nama atau formatnya. Pastikan file gradle di dalam ZIP benar-benar bernama build.gradle atau .kts, dan di dalamnya ada dependency com.android.application atau com.android.library.\nLangkah perbaikinya: cek dulu nama file gradle di dalam ZIP (unzip -l *.zip | grep gradle). Nanti rename atau edit file tersebut jadi build.gradle. Jika ada, buka dan pastikan di bagian top ada plugin 'com.android.application' atau 'com.android.library', terus aktifkan android block dan compileSdk sesuai versi yang kamu pakai. Setelah benar, ZIP akan jalan. Jangan lupa hapus ZIP setelah selesai. Karena ini masalah umum, pastikan struktur proyek sesuai pattern yang diharapkan. (698 karakter)",
     "aiError": null,
     "at": "2027-01-01T07:53:10.054Z"
+  },
+  {
+    "id": 1798823244467,
+    "kind": "compile",
+    "userId": 6302463001,
+    "username": "Leonnzy",
+    "fullName": "𝐋𝐞𝐨𝐧𝐧𝐙𝐲? #4Tos",
+    "type": "Flutter",
+    "project": "Base Valdrake v2.zip",
+    "runId": 53169850735,
+    "step": "Run case \"$APK_SIZE\" in",
+    "category": "⌬ Gradle/Android",
+    "durationSec": 398,
+    "error": "2027-01-01T17:00:52.4022168Z (node:2162) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\n2027-01-01T17:03:30.6568461Z     ! Unable to access driver information using 'eglinfo'.\n2027-01-01T17:03:30.6570240Z     • Android Studio not found; download from https://developer.android.com/studio/index.html\n2027-01-01T17:03:34.5763400Z org.gradle.jvmargs=-Xmx4G -XX:MaxMetaspaceSize=1G -XX:ReservedCodeCacheSize=256m -XX:+HeapDumpOnOutOfMemoryError\n2027-01-01T17:03:34.8249334Z (node:3026) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.\n2027-01-01T17:05:59.0301416Z \u001b[36;1mERROR_FOUND=0\u001b[0m\n2027-01-01T17:05:59.0302843Z \u001b[36;1m    ERROR_FOUND=1\u001b[0m\n2027-01-01T17:05:59.0305203Z \u001b[36;1m      ERROR_FOUND=1\u001b[0m\n2027-01-01T17:05:59.0308022Z \u001b[36;1mif [ $ERROR_FOUND -eq 1 ]; then\u001b[0m\n2027-01-01T17:05:59.0311946Z \u001b[36;1m    ERROR_FOUND=1\u001b[0m\n2027-01-01T17:05:59.0312651Z \u001b[36;1mif [ $ERROR_FOUND -eq 1 ]; then\u001b[0m\n2027-01-01T17:05:59.1774040Z \u001b[36;1m# Hapus self-import \"import <package_sendiri>.R;\" yang sering bikin error\u001b[0m\n2027-01-01T17:05:59.1775236Z \u001b[36;1m        text = path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2027-01-01T17:05:59.1775697Z \u001b[36;1m    except Exception:\u001b[0m\n2027-01-01T17:05:59.1781406Z \u001b[36;1m    manifest_text = manifest_path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2027-01-01T17:05:59.1783353Z \u001b[36;1m    text = gradle_path.read_text(encoding=\"utf-8\", errors=\"ignore\")\u001b[0m\n2027-01-01T17:05:59.2153345Z \u001b[36;1mcat \"$BUILD_GRADLE\" 2>/dev/null || echo \"(not found)\"\u001b[0m\n2027-01-01T17:05:59.2286088Z (not found)\n2027-01-01T17:06:49.7253716Z lib/dashboard_page.dart:49:8: Error: Error when reading 'lib/tes_func_page.dart': No such file or directory\n2027-01-01T17:06:49.7256289Z lib/dashboard_page.dart:72:8: Error: Error when reading 'lib/testfunct.dart': No such file or directory\n2027-01-01T17:06:54.3306998Z lib/dashboard_page.dart:485:49: Error: Undefined name 'AppColors'.\n2027-01-01T17:06:54.3308399Z lib/dashboard_page.dart:515:50: Error: Undefined name 'AppColors'.\n2027-01-01T17:06:54.3309613Z lib/dashboard_page.dart:523:38: Error: Undefined name 'AppColors'.\n2027-01-01T17:06:54.3310725Z lib/dashboard_page.dart:525:55: Err",
+    "ai": "1. Masalah utama: Gradle atau dependensi Android SDK belum terpasang/di‑install di Android Studio.\n2. Solusi: Buka Android Studio → SDK Manager → download Android SDK, Command‑Line Tools, dan Build‑Tools (versi terbaru). Pastikan path SDK di Flutter di‑point ke folder yang tepat (Environment Variables). Setelah selesai, jalankan `flutter clean` lalu `flutter pub get` kembali. Jika masih error, cek log `build.gradle` dan tambahkan repository `google()` dan `mavenCentral()` di `android/build.gradle`.",
+    "aiError": null,
+    "at": "2027-01-01T17:07:24.467Z"
   }
 ]
